@@ -17,11 +17,11 @@ AP denotes anteroposterior. LAT and ML both refer to the lateral view. The recon
 
 The demo illustrates the two-stage workflow from paired AP and lateral radiographs through vertebra extraction to L1–L5 surfaces in the template vertex order. Switch between original and extracted images, inspect calibrated projections, rotate the reconstruction, isolate individual lumbar levels, and overlay the CT reference.
 
-[![Reconstruction explorer showing biplanar images, L1–L5 surfaces and a CT reference overlay](https://github.com/user-attachments/assets/befe8ba0-956f-4d8f-8690-368cfa757af3)](https://ywx0314.github.io/lumbar-reconstruction/#demo)
+[![Reconstruction explorer showing biplanar images, L1–L5 surfaces and a CT reference overlay](docs/images/reconstruction-preview.jpg)](https://ywx0314.github.io/lumbar-reconstruction/#demo)
 
 The point-mapping workspace uses the supplied L1–L5 statistical shape model templates as **Case 000**. Select a lumbar level and target case, then place surface or interior points on the template to explore their corresponding locations in the reconstruction. Linked cameras and matching point colors support side-by-side inspection; interior-point depth, shell opacity and coordinate readouts make the transfer visible. Interior points are transferred using mean value coordinates of the corresponding boundary.
 
-[![Point-mapping workspace showing a template and reconstruction with a corresponding interior point](https://github.com/user-attachments/assets/79a7f160-96e7-461b-ac93-742aba5e6ccd)](https://ywx0314.github.io/lumbar-reconstruction/#mapping)
+[![Point-mapping workspace showing a template and reconstruction with a corresponding interior point](docs/images/mapping-preview.jpg)](https://ywx0314.github.io/lumbar-reconstruction/#mapping)
 
 *Click either preview to open its interactive workspace.*
 
